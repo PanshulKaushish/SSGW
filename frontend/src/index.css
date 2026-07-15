@@ -1,0 +1,123 @@
+.navbar-nav .nav-link {
+    font-weight: 500;
+    transition: 0.3s;
+    color: #fff;
+}
+
+i.fa-regular.fa-user {
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+i.fa-regular.fa-user:hover {
+    color: #71ECB6;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #71ECB6;
+}
+
+.navbar-nav .nav-link.active {
+    color: #71ECB6 !important;
+}
+
+.btn-primary {
+    border-radius: 30px;
+    padding: 10px 24px;
+}
+
+.logo {
+    width: 140px;
+}
+
+.custom-navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+}
+
+.hero-sec {
+    background-image: url(../src/assets/bg-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px 0px;
+    width: 100%;
+    float: left;
+    min-height: 100dvh;
+}
+
+.sec1 {
+    width: 100%;
+    float: left;
+    padding: 70px 0px;
+    background-color: #282727;
+}
+
+.main-para {
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.main-heads {
+    font-size: 38px;
+    color: #fff;
+    padding: 0px;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+.main-heads span {
+    background: linear-gradient(90deg, #ffffff, #5cb6f6, #00ffff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.sec {
+    width: 100%;
+    float: left;
+    padding: 70px 0px;
+    background-color: #282727;
+}
+
+.para {
+    color: #828282;
+    font-size: 18px;
+}
+
+.reveal-hidden {
+    opacity: 0;
+}
+
+.botn {
+    background: #0d6efd;
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s ease;
+    margin-top: 1rem;
+    padding: 1rem 2rem;
+    font-weight: 600;
+}
+
+.botn:hover {
+    color: #000000;
+    background: #5cb6f6;
+    transform: translateY(-5px);
+}
+.media-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #3a3a3a;
+    border-radius: inherit;
+    min-height: 60px;
+}

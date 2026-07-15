@@ -1,0 +1,354 @@
+[
+  {
+    "id": 1,
+    "label": "About-1",
+    "filename": "About-1.jpg",
+    "url": "/uploads/About-1.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.911Z"
+  },
+  {
+    "id": 2,
+    "label": "About-2",
+    "filename": "About-2.jpg",
+    "url": "/uploads/About-2.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.940Z"
+  },
+  {
+    "id": 3,
+    "label": "Export",
+    "filename": "Export.png",
+    "url": "/uploads/Export.png",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.953Z"
+  },
+  {
+    "id": 4,
+    "label": "Amber-Colour-Burette-50ml-405x405",
+    "filename": "Amber-Colour-Burette-50ml-405x405.jpg",
+    "url": "/uploads/Amber-Colour-Burette-50ml-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.954Z"
+  },
+  {
+    "id": 5,
+    "label": "Amber-Colour-Burette-5ml-405x405",
+    "filename": "Amber-Colour-Burette-5ml-405x405.jpg",
+    "url": "/uploads/Amber-Colour-Burette-5ml-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.954Z"
+  },
+  {
+    "id": 6,
+    "label": "Bacteiological-Incubator-405x405",
+    "filename": "Bacteiological-Incubator-405x405.jpg",
+    "url": "/uploads/Bacteiological-Incubator-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.955Z"
+  },
+  {
+    "id": 7,
+    "label": "Copper-Sulphate-Pentahydrate-500gm-405x405",
+    "filename": "Copper-Sulphate-Pentahydrate-500gm-405x405.jpg",
+    "url": "/uploads/Copper-Sulphate-Pentahydrate-500gm-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.955Z"
+  },
+  {
+    "id": 8,
+    "label": "Digital-balance-405x405",
+    "filename": "Digital-balance-405x405.jpg",
+    "url": "/uploads/Digital-balance-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.955Z"
+  },
+  {
+    "id": 9,
+    "label": "Double-Distillation-405x405",
+    "filename": "Double-Distillation-405x405.jpg",
+    "url": "/uploads/Double-Distillation-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.956Z"
+  },
+  {
+    "id": 10,
+    "label": "Exhaust-Fan-12-inch-405x405",
+    "filename": "Exhaust-Fan-12-inch-405x405.jpg",
+    "url": "/uploads/Exhaust-Fan-12-inch-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.956Z"
+  },
+  {
+    "id": 11,
+    "label": "Flexible-Duct-Pipe-for-Chimney-405x405",
+    "filename": "Flexible-Duct-Pipe-for-Chimney-405x405.jpg",
+    "url": "/uploads/Flexible-Duct-Pipe-for-Chimney-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.956Z"
+  },
+  {
+    "id": 12,
+    "label": "Hand-Gloves-405x405",
+    "filename": "Hand-Gloves-405x405.jpg",
+    "url": "/uploads/Hand-Gloves-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.957Z"
+  },
+  {
+    "id": 13,
+    "label": "Hexane-500ML-405x405",
+    "filename": "Hexane-500ML-405x405.jpg",
+    "url": "/uploads/Hexane-500ML-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.957Z"
+  },
+  {
+    "id": 14,
+    "label": "Hot-Air-Oven-405x405",
+    "filename": "Hot-Air-Oven-405x405.jpg",
+    "url": "/uploads/Hot-Air-Oven-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.957Z"
+  },
+  {
+    "id": 15,
+    "label": "Hot-Plate-405x405",
+    "filename": "Hot-Plate-405x405.jpg",
+    "url": "/uploads/Hot-Plate-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.957Z"
+  },
+  {
+    "id": 16,
+    "label": "Hygrometer-405x405",
+    "filename": "Hygrometer-405x405.jpg",
+    "url": "/uploads/Hygrometer-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.958Z"
+  },
+  {
+    "id": 17,
+    "label": "Inverter-1KVA-with-suitable-battery-405x405",
+    "filename": "Inverter-1KVA-with-suitable-battery-405x405.jpg",
+    "url": "/uploads/Inverter-1KVA-with-suitable-battery-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.958Z"
+  },
+  {
+    "id": 18,
+    "label": "first-aid-box-405x405",
+    "filename": "first-aid-box-405x405.jpg",
+    "url": "/uploads/first-aid-box-405x405.jpg",
+    "category": "lab equipments",
+    "uploadedAt": "2026-07-12T12:48:24.958Z"
+  },
+  {
+    "id": 19,
+    "label": "Pear-Shape-Flask-405x405",
+    "filename": "Pear-Shape-Flask-405x405.jpg",
+    "url": "/uploads/Pear-Shape-Flask-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.958Z"
+  },
+  {
+    "id": 20,
+    "label": "Pressure-Equalising-Funnel-405x405",
+    "filename": "Pressure-Equalising-Funnel-405x405.jpg",
+    "url": "/uploads/Pressure-Equalising-Funnel-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.959Z"
+  },
+  {
+    "id": 21,
+    "label": "Reaction-Flask-405x405",
+    "filename": "Reaction-Flask-405x405.jpg",
+    "url": "/uploads/Reaction-Flask-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.959Z"
+  },
+  {
+    "id": 22,
+    "label": "Reagent-Bottle-Glass-Stopper-405x405",
+    "filename": "Reagent-Bottle-Glass-Stopper-405x405.jpg",
+    "url": "/uploads/Reagent-Bottle-Glass-Stopper-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.959Z"
+  },
+  {
+    "id": 23,
+    "label": "Reagent-Bottle-Screw-Cap-405x405",
+    "filename": "Reagent-Bottle-Screw-Cap-405x405.jpg",
+    "url": "/uploads/Reagent-Bottle-Screw-Cap-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.960Z"
+  },
+  {
+    "id": 24,
+    "label": "Separating-Funnel-with-Glass-Stopcock-405x405",
+    "filename": "Separating-Funnel-with-Glass-Stopcock-405x405.jpg",
+    "url": "/uploads/Separating-Funnel-with-Glass-Stopcock-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.960Z"
+  },
+  {
+    "id": 25,
+    "label": "Separating-Funnel-with-PTFE-Stopcock-405x405",
+    "filename": "Separating-Funnel-with-PTFE-Stopcock-405x405.jpg",
+    "url": "/uploads/Separating-Funnel-with-PTFE-Stopcock-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.960Z"
+  },
+  {
+    "id": 26,
+    "label": "Separating-Funnel-with-Rotaflow-Stopcock-405x405",
+    "filename": "Separating-Funnel-with-Rotaflow-Stopcock-405x405.jpg",
+    "url": "/uploads/Separating-Funnel-with-Rotaflow-Stopcock-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.961Z"
+  },
+  {
+    "id": 27,
+    "label": "Sockets-405x405",
+    "filename": "Sockets-405x405.jpg",
+    "url": "/uploads/Sockets-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.961Z"
+  },
+  {
+    "id": 28,
+    "label": "Soxhlet-Apparatus-405x405",
+    "filename": "Soxhlet-Apparatus-405x405.jpg",
+    "url": "/uploads/Soxhlet-Apparatus-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.961Z"
+  },
+  {
+    "id": 29,
+    "label": "glass-multiple-adaptor-500x500-1-405x405",
+    "filename": "glass-multiple-adaptor-500x500-1-405x405.jpg",
+    "url": "/uploads/glass-multiple-adaptor-500x500-1-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.961Z"
+  },
+  {
+    "id": 30,
+    "label": "measuring-pipette-500x500-1-405x405",
+    "filename": "measuring-pipette-500x500-1-405x405.jpg",
+    "url": "/uploads/measuring-pipette-500x500-1-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.962Z"
+  },
+  {
+    "id": 31,
+    "label": "petri-dish-glass-4-inch-labogens-original-imafzg3jkduy7he7-405x405",
+    "filename": "petri-dish-glass-4-inch-labogens-original-imafzg3jkduy7he7-405x405.jpg",
+    "url": "/uploads/petri-dish-glass-4-inch-labogens-original-imafzg3jkduy7he7-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.962Z"
+  },
+  {
+    "id": 32,
+    "label": "receiver-adapters-bend-with-vent-500x500-1-405x405",
+    "filename": "receiver-adapters-bend-with-vent-500x500-1-405x405.jpg",
+    "url": "/uploads/receiver-adapters-bend-with-vent-500x500-1-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.962Z"
+  },
+  {
+    "id": 33,
+    "label": "reduction-adapter-500x500-1-405x405",
+    "filename": "reduction-adapter-500x500-1-405x405.jpg",
+    "url": "/uploads/reduction-adapter-500x500-1-405x405.jpg",
+    "category": "lab glassware",
+    "uploadedAt": "2026-07-12T12:48:24.963Z"
+  },
+  {
+    "id": 34,
+    "label": "bg-1",
+    "filename": "bg-1.jpg",
+    "url": "/uploads/bg-1.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.973Z"
+  },
+  {
+    "id": 35,
+    "label": "bg-2",
+    "filename": "bg-2.jpg",
+    "url": "/uploads/bg-2.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.974Z"
+  },
+  {
+    "id": 36,
+    "label": "category-bg1",
+    "filename": "category-bg1.jpg",
+    "url": "/uploads/category-bg1.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.975Z"
+  },
+  {
+    "id": 37,
+    "label": "category-bg2",
+    "filename": "category-bg2.jpg",
+    "url": "/uploads/category-bg2.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.975Z"
+  },
+  {
+    "id": 38,
+    "label": "category-bg3",
+    "filename": "category-bg3.jpg",
+    "url": "/uploads/category-bg3.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.975Z"
+  },
+  {
+    "id": 39,
+    "label": "category-bg4",
+    "filename": "category-bg4.jpg",
+    "url": "/uploads/category-bg4.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.976Z"
+  },
+  {
+    "id": 40,
+    "label": "export-1",
+    "filename": "export-1.jpg",
+    "url": "/uploads/export-1.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.977Z"
+  },
+  {
+    "id": 41,
+    "label": "export-2",
+    "filename": "export-2.jpg",
+    "url": "/uploads/export-2.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.978Z"
+  },
+  {
+    "id": 42,
+    "label": "export-3",
+    "filename": "export-3.jpg",
+    "url": "/uploads/export-3.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.978Z"
+  },
+  {
+    "id": 43,
+    "label": "img5",
+    "filename": "img5.jpg",
+    "url": "/uploads/img5.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.978Z"
+  },
+  {
+    "id": 44,
+    "label": "logo",
+    "filename": "logo.jpg",
+    "url": "/uploads/logo.jpg",
+    "category": "site",
+    "uploadedAt": "2026-07-12T12:48:24.985Z"
+  }
+]

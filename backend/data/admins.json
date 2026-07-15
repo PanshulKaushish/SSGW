@@ -1,0 +1,14 @@
+[
+  {
+    "id": "mrhrlp26pqwoft",
+    "email": "admin@ssgw.com",
+    "passwordHash": "$2a$10$gO1O0a82exR2azq/jK2CkOZyFcVc/vf7jtGNRyppo5qWBLy7RdxBi",
+    "createdAt": "2026-07-12T12:23:40.063Z"
+  },
+  {
+    "id": "mrht8ir0idq5a0",
+    "email": "admin1@ssgw.com",
+    "passwordHash": "$2a$10$8YhmY7EyFh/tp8UGA.gkeeoeevkerXSsFtE2nPRjGTFphNM9jjxlW",
+    "createdAt": "2026-07-12T13:09:24.588Z"
+  }
+]

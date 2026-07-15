@@ -1,0 +1,162 @@
+.export-title {
+    font-size: 38px;
+    color: #fff;
+    padding: 0px;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+.export-title span {
+    background: linear-gradient(90deg, #ffffff, #5cb6f6, #00ffff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+.export-text {
+    color: #c8c8c8;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.export-img img {
+    width: 100%;
+    border-radius: 20px;
+    transition: .4s;
+    height: 26rem;
+    filter: brightness(60%)
+}
+
+.export-img img:hover {
+    filter: brightness(90%);
+}
+
+.export {
+    background: #333232;
+    padding: 22px;
+    border-radius: 12px;
+    height: 100%;
+    border-left: 4px solid #0d6efd;
+    transition: .3s;
+}
+
+.export:hover {
+    transform: translateY(-6px);
+    background: #3c3b3b;
+}
+
+.export h5 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.export-btn {
+    background: #0d6efd;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.export-btn:hover {
+    background: #0b5ed7;
+    color: white;
+}
+
+.export-process {
+    background: #313131;
+    padding: 100px 0;
+}
+
+.process-card {
+    background: #3b3b3b;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    transition: .4s;
+    height: 100%;
+}
+
+.process-card:hover {
+    transform: translateY(-10px);
+    background: #404040;
+}
+
+.number {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, .08);
+}
+
+.process-icon {
+    font-size: 3rem;
+    color: #0d6efd;
+    margin-bottom: 25px;
+}
+
+.process-card h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.process-card p {
+    color: #bfbfbf;
+}
+
+.export-card,
+.doc-card {
+    background: #343434;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    transition: .3s;
+}
+
+.export-card:hover,
+.doc-card:hover {
+    transform: translateY(-8px);
+    background: #3d3d3d;
+}
+
+.export-card i {
+    font-size: 2.5rem;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+
+.export-list li {
+    margin-bottom: 15px;
+}
+
+.export-list {
+    list-style: none;
+    padding: 0;
+}
+
+.export-list li::before {
+    content: "\f00c";   /* check icon */
+    font: var(--fa-font-solid);
+    color: #0d6efd;
+    margin-right: 10px;
+    font-weight: 900;
+}
+
+.export-head {
+    font-size: 1.5rem;
+    color: #ffffff;
+}
+
+.export-hea {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}

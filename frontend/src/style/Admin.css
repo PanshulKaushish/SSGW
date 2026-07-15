@@ -1,0 +1,242 @@
+.admin-login-wrap {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #282727;
+    padding: 20px;
+}
+
+.admin-login-card {
+    background: #313131;
+    padding: 45px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.admin-login-card h2 {
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.admin-login-card .form-label {
+    color: #bcbcbc;
+}
+
+.admin-login-card .form-control {
+    background: #282727;
+    border: 1px solid #4b4b4b;
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 10px;
+}
+
+.admin-login-card .form-control:focus {
+    background: #282727;
+    color: #fff;
+    border-color: #0d6efd;
+    box-shadow: none;
+}
+
+.admin-login-note {
+    color: #9d9d9d;
+    font-size: 13px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.admin-login-note code {
+    color: #71ECB6;
+}
+
+.admin-login-error {
+    color: #ff6b6b;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.admin-loading {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #282727;
+    color: #bcbcbc;
+    font-size: 18px;
+}
+
+.admin-dashboard {
+    background: #282727;
+    min-height: 100dvh;
+    padding-top: 100px;
+}
+
+.admin-title {
+    color: #fff;
+    font-weight: 700;
+}
+
+.admin-logout-btn {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #4b4b4b;
+    padding: 8px 20px;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.admin-logout-btn:hover {
+    border-color: #71ECB6;
+    color: #71ECB6;
+}
+
+.admin-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.admin-tab-btn {
+    background: #313131;
+    color: #bcbcbc;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.admin-tab-btn.active,
+.admin-tab-btn:hover {
+    background: #71ECB6;
+    color: #000;
+}
+
+.admin-form-card,
+.admin-list-card {
+    background: #313131;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.admin-form-card h5,
+.admin-list-card h5 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.admin-form-card .form-control,
+.admin-form-card .form-select {
+    background: #282727;
+    border: 1px solid #4b4b4b;
+    color: #fff;
+}
+
+.admin-form-card .form-control:focus,
+.admin-form-card .form-select:focus {
+    background: #282727;
+    color: #fff;
+    border-color: #0d6efd;
+    box-shadow: none;
+}
+
+.admin-status {
+    color: #71ECB6;
+    font-size: 14px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.admin-list-row,
+.admin-enquiry-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #282727;
+    padding: 16px 20px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    gap: 15px;
+}
+
+.admin-list-row strong,
+.admin-enquiry-row strong {
+    color: #fff;
+}
+
+.admin-delete-btn {
+    background: transparent;
+    color: #ff6b6b;
+    border: 1px solid #ff6b6b;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.admin-delete-btn:hover {
+    background: #ff6b6b;
+    color: #fff;
+}
+
+.admin-enquiry-products {
+    color: #bcbcbc;
+    font-size: 14px;
+    margin-bottom: 0;
+    padding-left: 18px;
+}
+
+.admin-status-select {
+    background: #313131;
+    border: 1px solid #4b4b4b;
+    color: #fff;
+    width: auto;
+    min-width: 130px;
+}
+
+.admin-media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.admin-media-item {
+    background: #282727;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.admin-media-item img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+}
+
+.admin-media-info {
+    padding: 10px;
+}
+
+.admin-media-id {
+    display: inline-block;
+    background: #71ECB6;
+    color: #000;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-bottom: 6px;
+}
+
+.admin-media-info .para {
+    font-size: 12px;
+    color: #bcbcbc;
+    word-break: break-word;
+}
+
+.admin-media-info .admin-delete-btn {
+    font-size: 11px;
+    padding: 4px 12px;
+}
