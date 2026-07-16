@@ -63,7 +63,7 @@ function Export() {
                 </div>
               </Reveal>
 
-              <Reveal animation='fade-in' duration='duration-slow'>
+              <Reveal animation='fade-in' duration='duration-slow' className='text-center'>
                 <button className="botn">
                   Request Export Quote
                 </button>

@@ -52,9 +52,11 @@ function Home() {
                 <h6 className="h-head">WHO WE ARE</h6>
                 <h2 className="home-head">Engineering Excellence in <span>Scientific Instrumentation</span></h2>
                 <p className="para">
-                  The scientific instrumentation industry has been playing a key role to sustain the growth of the world. Over time there is an ever-increasing need for us at Shamboo Scientific Glass Works to meet the more diversified and sophisticated demand from all walks of our industrial society. Shamboo Scientific Glass Works with enormous and diverse experience is the leading ISO 9001:2015 certified Manufacturer Company engaged in manufacturing and exporting high-quality <b>laboratory glassware, laboratory glass equipment, and borosilicate glass equipment</b> with a low coefficient of linear expansion borosilicate glass. These all products are perfectly matched components of top quality materials which guarantee economical and high-performance solutions tailored to customer requirements.
+                  The scientific instrumentation industry plays a vital role in driving global progress, and at <b>Shamboo Scientific Glass Works</b>, we are committed to meeting the evolving needs of modern industries. As an <b>ISO 9001:2015 certified manufacturer and exporter</b>, we specialize in high-quality laboratory glassware, laboratory glass equipment, and borosilicate glass equipment. Our products are crafted from premium materials to deliver reliable, durable, and cost-effective solutions tailored to our customers' requirements.
                 </p>
-                <Link to="/about"><button className='botn'>Discover more</button></Link>
+                <div className="text-center mt-4">
+                  <Link to="/about"><button className='botn ps-5 pe-5'>Discover more</button></Link>
+                </div>
               </Reveal>
             </div>
           </div>
@@ -228,9 +230,11 @@ function Home() {
                   </div>
                 </div>
 
-                <Link to="/export">
-                  <button className='botn'>Discover more</button>
-                </Link>
+                <div className="text-center">
+                  <Link to="/export">
+                    <button className='botn ps-5 pe-5'>Discover more</button>
+                  </Link>
+                </div>
               </Reveal>
             </div>
 
@@ -340,7 +344,7 @@ function Home() {
                     </div>
 
 
-                    <div className="col-xxl-12">
+                    <div className="col-xxl-12 text-center">
                       <Reveal animation="zoom-in" duration='duration-medium'>
                         <button type="submit" className="botn">Send Enquiry</button>
                       </Reveal>

@@ -22,7 +22,7 @@ function Contact() {
                   export inquiries, or technical support.
                 </p>
                 <div className="contact-hero-btn">
-                  <button className="botn">
+                  <button className="botn  ps-5 pe-5">
                     Send Enquiry
                   </button>
                 </div>
@@ -190,7 +190,7 @@ function Contact() {
 
                   <div className="col-xxl-12">
                     <Reveal animation="zoom-in" delay="delay-800" className='text-center'>
-                      <button type="submit" className="botn">Send Enquiry</button>
+                      <button type="submit" className="botn ps-5 pe-5">Send Enquiry</button>
                     </Reveal>
                   </div>
                 </div>

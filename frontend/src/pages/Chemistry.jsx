@@ -80,7 +80,7 @@ function Chemistry() {
                 <div className="chem-feature-card">
                   <i className="fa-solid fa-shield-halved"></i>
                   <h5>Chemical Resistant</h5>
-                  <p className="para">Built to handle acids, solvents, and reactive reagents safely.</p>
+                  <p className="para">Built to handle acids, solvents, and reactive reagents for reliable performance.</p>
                 </div>
               </Reveal>
             </div>
@@ -89,7 +89,7 @@ function Chemistry() {
                 <div className="chem-feature-card">
                   <i className="fa-solid fa-truck-fast"></i>
                   <h5>Reliable Supply</h5>
-                  <p className="para">Consistent stock for institutions and repeat orders.</p>
+                  <p className="para">Consistent stock for institutions and repeat orders with timely delivery</p>
                 </div>
               </Reveal>
             </div>
