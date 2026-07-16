@@ -15,6 +15,7 @@ import Header from './components/Header'
 import LaboratoryEquipments from './pages/Laboratory-instruments'
 import AboutUs from './pages/About-us'
 // import ProductCard from './components/ProductCard'
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
 
@@ -35,6 +36,7 @@ function App() {
         </Routes>
         <Footer />
       </BrowserRouter>
+      <Analytics />
     </MediaProvider>
   )
 }
