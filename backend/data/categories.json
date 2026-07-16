@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Boeosilcate Glassware",
+    "slug": "boeosilcate-glassware",
+    "description": "",
+    "image": "/uploads/image-1784097592164-601231377.jpg",
+    "createdAt": "2026-07-15T06:39:52.176Z"
+  },
+  {
+    "id": 2,
+    "name": "Chemistry Equipments",
+    "slug": "chemistry-equipments",
+    "description": "",
+    "image": "/uploads/image-1784097553807-441715670.jpg",
+    "createdAt": "2026-07-15T06:38:50.663Z"
+  },
+  {
+    "id": 3,
+    "name": "Biology Equipments",
+    "slug": "biology-equipments",
+    "description": "",
+    "image": "/uploads/image-1784097486471-713002629.jpg",
+    "createdAt": "2026-07-15T06:20:16.888Z"
+  },
+  {
+    "id": 4,
+    "name": "Lab Equipments",
+    "slug": "lab-equipments",
+    "description": "",
+    "image": "/uploads/image-1784097559858-966022556.jpg",
+    "createdAt": "2026-07-15T10:00:00.000Z"
+  }
+]

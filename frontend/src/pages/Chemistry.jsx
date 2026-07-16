@@ -1,25 +1,37 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import '../style/Chemistry.css'
 import Reveal from '../components/Reveal'
 
-const products = [
-  { name: 'Erlenmeyer Flask', spec: 'Borosilicate glass, 100ml - 2L' },
-  { name: 'Volumetric Flask', spec: 'Class A precision, 50ml - 1L' },
-  { name: 'Burette & Stand', spec: 'Glass stopcock, 25ml & 50ml' },
-  { name: 'Test Tube Rack Set', spec: 'Acid-resistant, 12/24 hole' },
-  { name: 'Reagent Bottles', spec: 'Amber & clear glass, 100ml - 1L' },
-  { name: 'Bunsen Burner', spec: 'Brass, adjustable flame' },
-]
+import { API_BASE, UPLOADS_BASE } from '../config'
+const CATEGORY_SLUG = 'chemistry-equipments' // must match the slug generated for this category (slugify of the category name)
+const PAGE_SIZE = 12
 
 function Chemistry() {
+  const [products, setProducts] = useState([])
+  const [loading, setLoading] = useState(true)
+
+  useEffect(() => {
+    fetch(`${API_BASE}/products?category=${CATEGORY_SLUG}`)
+      .then((r) => r.json())
+      .then(setProducts)
+      .catch(() => setProducts([]))
+      .finally(() => setLoading(false))
+  }, [])
+
+  const [page, setPage] = useState(1)
+  useEffect(() => { setPage(1) }, [products.length])
+  const totalPages = Math.max(1, Math.ceil(products.length / PAGE_SIZE))
+  const safePage = Math.min(page, totalPages)
+  const pagedProducts = products.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE)
+
   return (
     <div>
-      <section className="hero-sec">
+      <section className="her-sec">
         <div className="container">
           <div className="row align-items-center g-5">
             <div className="col-xxl-6">
               <Reveal animation="slide-in-left" duration="duration-medium">
-                <h1 className="main-head">
+                <h1 className="main-heads mt-5">
                   Chemistry Lab
                   <span> Equipment</span>
                 </h1>
@@ -29,18 +41,6 @@ function Chemistry() {
                   research facilities, and industrial QC departments.
                 </p>
                 <button className="botn">Request Catalogue</button>
-              </Reveal>
-            </div>
-
-            <div className="col-xxl-6">
-              <Reveal animation="slide-in-right" duration="duration-medium">
-                <div className="chem-hero-img">
-                  {/* IMG: Wide shot of chemistry glassware - flasks, burettes, beakers with colored liquids */}
-                  <img
-                    src="https://images.unsplash.com/photo-1554475901-4538ddfbccc2?w=1000&q=80"
-                    alt="Chemistry Lab Equipment"
-                  />
-                </div>
               </Reveal>
             </div>
           </div>
@@ -108,24 +108,48 @@ function Chemistry() {
           </Reveal>
 
           <div className="row g-4">
-            {products.map((p, i) => (
-              <div className="col-xxl-4 col-md-6" key={p.name}>
+            {loading && <p className="para">Loading products...</p>}
+
+            {!loading && products.length === 0 && (
+              <p className="para">No products in this category yet.</p>
+            )}
+
+            {pagedProducts.map((p, i) => (
+              <div className="col-xxl-3 col-md-6" key={p.id}>
                 <Reveal animation="zoom-in" delay={i % 3 === 1 ? 'delay-200' : i % 3 === 2 ? 'delay-400' : ''}>
                   <div className="chem-product-card">
-                    {/* IMG: Product photo of the item on a plain white/light background, studio lighting */}
+                    {/* Real product image from backend uploads, falls back to a placeholder if none was set */}
                     <img
-                      src={`https://images.unsplash.com/photo-1616091238212-59e8bcb7b8f9?w=500&q=80&sig=${i}`}
+                      src={
+                        p.images && p.images.length > 0
+                          ? `${UPLOADS_BASE}${p.images[0]}`
+                          : 'https://via.placeholder.com/500x500?text=No+Image'
+                      }
                       alt={p.name}
                     />
                     <div className="chem-product-info">
                       <h5>{p.name}</h5>
-                      <p className="para">{p.spec}</p>
+                      <p className="para">{p.unit || p.description}</p>
                       <button className="chem-enquire-btn">Enquire Now</button>
                     </div>
                   </div>
                 </Reveal>
               </div>
             ))}
+
+          {totalPages > 1 && (
+            <div className="chem-page-tabs">
+              {Array.from({ length: totalPages }, (_, idx) => idx + 1).map((n) => (
+                <button
+                  key={n}
+                  className={`chem-page-tab-btn ${n === safePage ? 'active' : ''}`}
+                  onClick={() => setPage(n)}
+                >
+                  {n}
+                </button>
+              ))}
+            </div>
+          )}
           </div>
         </div>
       </section>

@@ -1,1 +1,1778 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Dissecting Tool Kit",
+    "slug": "dissecting-tool-kit",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/dissecting-tool-kit.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Electronic Balance",
+    "slug": "electronic-balance",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/electronic-balance.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Evaporating Dish",
+    "slug": "evaporating-dish",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/evaporating-dish.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Hot Plate",
+    "slug": "hot-plate",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/hot-plate.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Microscope",
+    "slug": "microscope",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/microscope.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Safety Apparatus",
+    "slug": "safety-apparatus",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/safety-apparatus.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "Beaker",
+    "slug": "beaker",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/beaker.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "Forceps Tongs",
+    "slug": "forceps-tongs",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/forceps-tongs.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "name": "Images 1",
+    "slug": "images-1",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/images-1.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "name": "Test Tube Rack",
+    "slug": "test-tube-rack",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/test-tube-rack.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "name": "Thermometer",
+    "slug": "thermometer",
+    "categorySlug": "biology-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/thermometer.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 12,
+    "name": "Borosilicate 2 Neck Round Bottom Flask",
+    "slug": "borosilicate-2-neck-round-bottom-flask",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-2-neck-round-bottom-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "name": "Borosilicate 3 NECK FLASK",
+    "slug": "borosilicate-3-neck-flask",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-3-neck-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "name": "Borosilicate 4 Neck 3 Ltr",
+    "slug": "borosilicate-4-neck-3-ltr",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-4-neck-3-ltr.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "name": "Borosilicate Adapter Cone With Stem To Rubber Tubing",
+    "slug": "borosilicate-adapter-cone-with-stem-to-rubber-tubing",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-adapter-cone-with-stem-to-rubber-tubing.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 16,
+    "name": "Borosilicate Allihn Condenser",
+    "slug": "borosilicate-allihn-condenser",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-allihn-condenser.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 17,
+    "name": "Borosilicate Automatic Burette",
+    "slug": "borosilicate-automatic-burette",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-automatic-burette.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 18,
+    "name": "Borosilicate Beaker Tall Form 250ml",
+    "slug": "borosilicate-beaker-tall-form-250ml",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-beaker-tall-form-250ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 19,
+    "name": "Borosilicate Burette With PTFE Stopcock",
+    "slug": "borosilicate-burette-with-ptfe-stopcock",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-burette-with-ptfe-stopcock.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 20,
+    "name": "Borosilicate CD 0001 004eb",
+    "slug": "borosilicate-cd-0001-004eb",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-cd-0001-004eb.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 21,
+    "name": "Borosilicate Centrifuge Tubes",
+    "slug": "borosilicate-centrifuge-tubes",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-centrifuge-tubes.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 22,
+    "name": "Borosilicate Coil Condenser",
+    "slug": "borosilicate-coil-condenser",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-coil-condenser.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 23,
+    "name": "Borosilicate Cones",
+    "slug": "borosilicate-cones",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-cones.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 24,
+    "name": "Borosilicate Davies Condenser Double Surface 142",
+    "slug": "borosilicate-davies-condenser-double-surface-142",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-davies-condenser-double-surface-142.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 25,
+    "name": "Borosilicate Desiccator Non Vacuum",
+    "slug": "borosilicate-desiccator-non-vacuum",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-desiccator-non-vacuum.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 26,
+    "name": "Borosilicate Desiccator Vacuum",
+    "slug": "borosilicate-desiccator-vacuum",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-desiccator-vacuum.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 27,
+    "name": "Borosilicate Adapter Cone To Rubber Tubing",
+    "slug": "borosilicate-adapter-cone-to-rubber-tubing",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-adapter-cone-to-rubber-tubing.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 28,
+    "name": "Borosilicate Bod Bottle With Solid Stopper 2c 300 Ml",
+    "slug": "borosilicate-bod-bottle-with-solid-stopper-2c-300-ml",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-bod-bottle-with-solid-stopper-2c-300-ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 29,
+    "name": "Borosilicate Borosilicate Glass Burette 25ml X 1 Bfc",
+    "slug": "borosilicate-borosilicate-glass-burette-25ml-x-1-bfc",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-borosilicate-glass-burette-25ml-x-1-bfc.jpeg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 30,
+    "name": "Borosilicate Clevenger Apparatus 1551548760 4763179",
+    "slug": "borosilicate-clevenger-apparatus-1551548760-4763179",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-clevenger-apparatus-1551548760-4763179.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 31,
+    "name": "Borosilicate Conical Flask",
+    "slug": "borosilicate-conical-flask",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-conical-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 32,
+    "name": "Borosilicate Conical Flask Screw Cap",
+    "slug": "borosilicate-conical-flask-screw-cap",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-conical-flask-screw-cap.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 33,
+    "name": "Borosilicate Dews Culture Tube",
+    "slug": "borosilicate-dews-culture-tube",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-dews-culture-tube.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 34,
+    "name": "Borosilicate Distilling Flask",
+    "slug": "borosilicate-distilling-flask",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-distilling-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 35,
+    "name": "Borosilicate Essential Oil Distillation Apparatus",
+    "slug": "borosilicate-essential-oil-distillation-apparatus",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-essential-oil-distillation-apparatus.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 36,
+    "name": "Borosilicate Filter Buchner Flask Light Wall",
+    "slug": "borosilicate-filter-buchner-flask-light-wall",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-filter-buchner-flask-light-wall.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 37,
+    "name": "Borosilicate Glass Multiple Adaptor",
+    "slug": "borosilicate-glass-multiple-adaptor",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-glass-multiple-adaptor.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 38,
+    "name": "Borosilicate Images",
+    "slug": "borosilicate-images",
+    "categorySlug": "boeosilcate-glassware",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-images.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 39,
+    "name": "1all Glass Single Water Distillation",
+    "slug": "1all-glass-single-water-distillation",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/1all-glass-single-water-distillation.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 40,
+    "name": "4automatic Water Distillation Cabinet Model 2 Ltr Hr 4 Ltr Hr",
+    "slug": "4automatic-water-distillation-cabinet-model-2-ltr-hr-4-ltr-hr",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/4automatic-water-distillation-cabinet-model-2-ltr-hr-4-ltr-hr.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 41,
+    "name": "Amber Colour Burette 50ml",
+    "slug": "amber-colour-burette-50ml",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/amber-colour-burette-50ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 42,
+    "name": "Amber Colour Burette 5ml",
+    "slug": "amber-colour-burette-5ml",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/amber-colour-burette-5ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 43,
+    "name": "Bacteiological Incubator",
+    "slug": "bacteiological-incubator",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/bacteiological-incubator.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 44,
+    "name": "Copper Sulphate Pentahydrate 500gm",
+    "slug": "copper-sulphate-pentahydrate-500gm",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/copper-sulphate-pentahydrate-500gm.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 45,
+    "name": "Digital Balance",
+    "slug": "digital-balance",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/digital-balance.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 46,
+    "name": "Double Distillation",
+    "slug": "double-distillation",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/double-distillation.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 47,
+    "name": "Exhaust Fan 12 Inch",
+    "slug": "exhaust-fan-12-inch",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/exhaust-fan-12-inch.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 48,
+    "name": "Flexible Duct Pipe For Chimney",
+    "slug": "flexible-duct-pipe-for-chimney",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/flexible-duct-pipe-for-chimney.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 49,
+    "name": "Hand Gloves",
+    "slug": "hand-gloves",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/hand-gloves.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 50,
+    "name": "Hexane 500ML",
+    "slug": "hexane-500ml",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/hexane-500ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 51,
+    "name": "Hot Air Oven",
+    "slug": "hot-air-oven",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/hot-air-oven.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 52,
+    "name": "Hot Plate",
+    "slug": "hot-plate",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/hot-plate-2.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 53,
+    "name": "Hygrometer",
+    "slug": "hygrometer",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/hygrometer.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 54,
+    "name": "Inverter 1KVA With Suitable Battery",
+    "slug": "inverter-1kva-with-suitable-battery",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/inverter-1kva-with-suitable-battery.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 55,
+    "name": "First Aid Box",
+    "slug": "first-aid-box",
+    "categorySlug": "lab-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/first-aid-box.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 56,
+    "name": "2 Neck Round Bottom Flask",
+    "slug": "2-neck-round-bottom-flask",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/2-neck-round-bottom-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 57,
+    "name": "3 NECK FLASK",
+    "slug": "3-neck-flask",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/3-neck-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 58,
+    "name": "4 Neck 3 Ltr",
+    "slug": "4-neck-3-ltr",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/4-neck-3-ltr.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 59,
+    "name": "Adapter Cone With Stem To Rubber Tubing",
+    "slug": "adapter-cone-with-stem-to-rubber-tubing",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/adapter-cone-with-stem-to-rubber-tubing.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 60,
+    "name": "Allihn Condenser",
+    "slug": "allihn-condenser",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/allihn-condenser.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 61,
+    "name": "Automatic Burette",
+    "slug": "automatic-burette",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/automatic-burette.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 62,
+    "name": "Beaker Tall Form 250ml",
+    "slug": "beaker-tall-form-250ml",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/beaker-tall-form-250ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 63,
+    "name": "Burette With PTFE Stopcock",
+    "slug": "burette-with-ptfe-stopcock",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/burette-with-ptfe-stopcock.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 64,
+    "name": "CD 0001 004eb",
+    "slug": "cd-0001-004eb",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/cd-0001-004eb.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 65,
+    "name": "Centrifuge Tubes",
+    "slug": "centrifuge-tubes",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/centrifuge-tubes.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 66,
+    "name": "Coil Condenser",
+    "slug": "coil-condenser",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/coil-condenser.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 67,
+    "name": "Cones",
+    "slug": "cones",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/cones.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 68,
+    "name": "Davies Condenser Double Surface 142",
+    "slug": "davies-condenser-double-surface-142",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/davies-condenser-double-surface-142.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 69,
+    "name": "Desiccator Non Vacuum",
+    "slug": "desiccator-non-vacuum",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/desiccator-non-vacuum.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 70,
+    "name": "Desiccator Vacuum",
+    "slug": "desiccator-vacuum",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/desiccator-vacuum.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 71,
+    "name": "Lab Safety Shower With Eye Washer",
+    "slug": "lab-safety-shower-with-eye-washer",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/lab-safety-shower-with-eye-washer.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 72,
+    "name": "Lab Wash 2.5 L",
+    "slug": "lab-wash-2-5-l",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/lab-wash-2-5-l.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 73,
+    "name": "Magnetic Stirrer",
+    "slug": "magnetic-stirrer",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/magnetic-stirrer.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 74,
+    "name": "Methyl Orange Indicator 100ml",
+    "slug": "methyl-orange-indicator-100ml",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/methyl-orange-indicator-100ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 75,
+    "name": "Multiparameter Portable Water Analysis Chlorimeter",
+    "slug": "multiparameter-portable-water-analysis-chlorimeter",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/multiparameter-portable-water-analysis-chlorimeter.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 76,
+    "name": "Office Steel Almirah Large",
+    "slug": "office-steel-almirah-large",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/office-steel-almirah-large.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 77,
+    "name": "Pear Shape Flask",
+    "slug": "pear-shape-flask",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/pear-shape-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 78,
+    "name": "Portable Turbidity Meter Hand Held",
+    "slug": "portable-turbidity-meter-hand-held",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/portable-turbidity-meter-hand-held.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 79,
+    "name": "Pressure Equalising Funnel",
+    "slug": "pressure-equalising-funnel",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/pressure-equalising-funnel.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 80,
+    "name": "QF1004",
+    "slug": "qf1004",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/qf1004.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 81,
+    "name": "Reaction Flask",
+    "slug": "reaction-flask",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/reaction-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 82,
+    "name": "Reagent Bottle Glass Stopper",
+    "slug": "reagent-bottle-glass-stopper",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/reagent-bottle-glass-stopper.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 83,
+    "name": "Reagent Bottle Screw Cap",
+    "slug": "reagent-bottle-screw-cap",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/reagent-bottle-screw-cap.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 84,
+    "name": "Separating Funnel With Glass Stopcock",
+    "slug": "separating-funnel-with-glass-stopcock",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/separating-funnel-with-glass-stopcock.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 85,
+    "name": "Separating Funnel With PTFE Stopcock",
+    "slug": "separating-funnel-with-ptfe-stopcock",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/separating-funnel-with-ptfe-stopcock.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 86,
+    "name": "Separating Funnel With Rotaflow Stopcock",
+    "slug": "separating-funnel-with-rotaflow-stopcock",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/separating-funnel-with-rotaflow-stopcock.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 87,
+    "name": "Sloted Angle Rack 2 X2.5 Feet",
+    "slug": "sloted-angle-rack-2-x2-5-feet",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/sloted-angle-rack-2-x2-5-feet.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 88,
+    "name": "Sockets",
+    "slug": "sockets",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/sockets.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 89,
+    "name": "Soxhlet Apparatus",
+    "slug": "soxhlet-apparatus",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/soxhlet-apparatus.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 90,
+    "name": "Spectrophotometer Cuvette Quartz 18 Rectangular Size 10mm",
+    "slug": "spectrophotometer-cuvette-quartz-18-rectangular-size-10mm",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/spectrophotometer-cuvette-quartz-18-rectangular-size-10mm.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 91,
+    "name": "Toluene 500ml",
+    "slug": "toluene-500ml",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/toluene-500ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 92,
+    "name": "Tungstan Bulb For Hach",
+    "slug": "tungstan-bulb-for-hach",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/tungstan-bulb-for-hach.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 93,
+    "name": "Adapter Cone To Rubber Tubing",
+    "slug": "adapter-cone-to-rubber-tubing",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/adapter-cone-to-rubber-tubing.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 94,
+    "name": "Bod Bottle With Solid Stopper 2c 300 Ml",
+    "slug": "bod-bottle-with-solid-stopper-2c-300-ml",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/bod-bottle-with-solid-stopper-2c-300-ml.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 95,
+    "name": "Borosilicate Glass Burette 25ml X 1 Bfc",
+    "slug": "borosilicate-glass-burette-25ml-x-1-bfc",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/borosilicate-glass-burette-25ml-x-1-bfc.jpeg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 96,
+    "name": "Clevenger Apparatus 1551548760 4763179",
+    "slug": "clevenger-apparatus-1551548760-4763179",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/clevenger-apparatus-1551548760-4763179.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 97,
+    "name": "Conical Flask",
+    "slug": "conical-flask",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/conical-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 98,
+    "name": "Conical Flask Screw Cap",
+    "slug": "conical-flask-screw-cap",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/conical-flask-screw-cap.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 99,
+    "name": "Dews Culture Tube",
+    "slug": "dews-culture-tube",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/dews-culture-tube.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 100,
+    "name": "Distilling Flask",
+    "slug": "distilling-flask",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/distilling-flask.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 101,
+    "name": "Essential Oil Distillation Apparatus",
+    "slug": "essential-oil-distillation-apparatus",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/essential-oil-distillation-apparatus.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 102,
+    "name": "Filter Buchner Flask Light Wall",
+    "slug": "filter-buchner-flask-light-wall",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/filter-buchner-flask-light-wall.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 103,
+    "name": "Glass Multiple Adaptor",
+    "slug": "glass-multiple-adaptor",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/glass-multiple-adaptor.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 104,
+    "name": "Images",
+    "slug": "images",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/images.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 105,
+    "name": "Lab Refrigerator",
+    "slug": "lab-refrigerator",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/lab-refrigerator.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 106,
+    "name": "Measuring Pipette",
+    "slug": "measuring-pipette",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/measuring-pipette.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 107,
+    "name": "Petri Dish Glass 4 Inch Labogens",
+    "slug": "petri-dish-glass-4-inch-labogens",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/petri-dish-glass-4-inch-labogens.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 108,
+    "name": "Ph Meter SSE PH",
+    "slug": "ph-meter-sse-ph",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/ph-meter-sse-ph.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 109,
+    "name": "Receiver Adapters Bend With Vent",
+    "slug": "receiver-adapters-bend-with-vent",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/receiver-adapters-bend-with-vent.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 110,
+    "name": "Reduction Adapter",
+    "slug": "reduction-adapter",
+    "categorySlug": "chemistry-equipments",
+    "description": "",
+    "unit": "per piece",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/reduction-adapter.jpg"
+    ],
+    "createdAt": "2026-07-15T12:00:00.000Z"
+  },
+  {
+    "id": 111,
+    "name": "Regeanta",
+    "slug": "regeanta",
+    "categorySlug": "laboratory-instruments",
+    "description": "asdfsad",
+    "unit": "asdfasdf",
+    "minOrderQty": 1,
+    "inStock": true,
+    "featured": false,
+    "specifications": [],
+    "images": [
+      "/uploads/images-1784096171436-488314351.jpg"
+    ],
+    "createdAt": "2026-07-15T06:16:11.445Z"
+  }
+]

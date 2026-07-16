@@ -12,7 +12,19 @@ function Header() {
               <Media id={44} alt="Logo" className="logo" />
             </NavLink>
 
-            <div className="collapse navbar-collapse justify-content-center">
+            <button
+              className="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainNavContent"
+              aria-controls="mainNavContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span className="navbar-toggler-icon"></span>
+            </button>
+
+            <div className="collapse navbar-collapse justify-content-center" id="mainNavContent">
               <ul className="navbar-nav gap-4">
                 <li className="nav-item">
                   <NavLink to="/" className={({ isActive }) => `nav-link ${isActive ? "active" : ""}`}>Home</NavLink>
@@ -29,10 +41,13 @@ function Header() {
                       <NavLink to="/categories/biology" className={({ isActive }) => isActive ? "dropdown-item active" : "dropdown-item"}>Biology Equipments</NavLink>
                     </li>
                     <li>
-                      <NavLink to="/categories/biology" className={({ isActive }) => isActive ? "dropdown-item active" : "dropdown-item"}>Chemistry Equipments</NavLink>
+                      <NavLink to="/categories/chemistry" className={({ isActive }) => isActive ? "dropdown-item active" : "dropdown-item"}>Chemistry Equipments</NavLink>
                     </li>
                     <li>
-                      <NavLink to="/categories/biology" className={({ isActive }) => isActive ? "dropdown-item active" : "dropdown-item"}>Laboratory Equipments</NavLink>
+                      <NavLink to="/categories/laboratoryEquipments" className={({ isActive }) => isActive ? "dropdown-item active" : "dropdown-item"}>Laboratory Equipments</NavLink>
+                    </li>
+                    <li>
+                      <NavLink to="/categories/borosilcateGlassware" className={({ isActive }) => isActive ? "dropdown-item active" : "dropdown-item"}>Borosilcate Glassware</NavLink>
                     </li>
                   </ul>
                 </li>

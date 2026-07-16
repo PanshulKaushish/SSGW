@@ -14,7 +14,7 @@ app.use(cors({ origin: process.env.FRONTEND_URL || "*" }));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// Serve uploaded images: http://localhost:5000/uploads/<filename>
+// Serve uploaded images: <BACKEND_URL>/uploads/<filename>
 app.use("/uploads", express.static(path.join(__dirname, "../uploads")));
 
 app.get("/api/health", (req, res) => res.json({ status: "ok" }));

@@ -5,12 +5,12 @@ import '../style/Contact.css'
 function Contact() {
   return (
     <div>
-      <section className="hero-sec">
+      <section className="her-sec">
         <div className="container">
-          <div className="row align-items-center g-5">
-            <div className="col-xxl-7 col-xl-7">
+          <div className="row align-items-center text-center">
+            <div className="col-xxl-12">
               <Reveal animation="slide-in-left" duration="duration-medium">
-                <h1 className="main-head mt-3">
+                <h1 className="main-heads mt-5">
                   Let's Build Better
                   <span> Scientific Solutions</span>
                 </h1>
@@ -28,26 +28,14 @@ function Contact() {
                 </div>
               </Reveal>
             </div>
-
-            <div className="col-xxl-5 col-xl-5">
-              <Reveal animation="slide-in-right" duration="duration-medium">
-                <div className="contact-hero-img">
-                  {/* 
-                  <img
-                    src={contactHero}
-                    alt="Contact Us"
-                  /> */}
-                </div>
-              </Reveal>
-            </div>
           </div>
         </div>
       </section>
 
       <section className="sec1">
         <div className="container">
-          <div className="row g-5 align-items-center">
-            <div className="col-xxl-5">
+          <div className="row align-items-center">
+            <div className="col-xxl-12">
               <Reveal animation="slide-in-left">
                 <span className="contact-tag">
                   GET IN TOUCH
@@ -130,10 +118,6 @@ function Contact() {
                   </Reveal>
                 </div>
               </div>
-            </div>
-
-            <div className="col-xxl-7">
-              {/* <img src={contactForm} alt="" /> */}
             </div>
           </div>
         </div>
@@ -276,7 +260,7 @@ function Contact() {
                   <i className="fa-solid fa-handshake"></i>
                   <h5>Reliable Partnership</h5>
                   <p className="para">
-                    Building long-term relationships through quality products and dependable service.
+                    Building long-term relationships through quality products.
                   </p>
                 </div>
               </Reveal>
@@ -326,7 +310,7 @@ function Contact() {
                   <h5>Business Hours</h5>
                   <p className="para">
                     Monday - Saturday<br />
-                    9:00 AM - 6:00 PM
+                    10:00 AM - 6:00 PM
                   </p>
                 </div>
               </Reveal>

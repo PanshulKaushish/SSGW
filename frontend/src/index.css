@@ -11,15 +11,15 @@ i.fa-regular.fa-user {
 }
 
 i.fa-regular.fa-user:hover {
-    color: #71ECB6;
+    color: #0d6efd;
 }
 
 .navbar-nav .nav-link:hover {
-    color: #71ECB6;
+    color: #0d6efd;
 }
 
 .navbar-nav .nav-link.active {
-    color: #71ECB6 !important;
+    color: #0d6efd !important;
 }
 
 .btn-primary {
@@ -48,6 +48,16 @@ i.fa-regular.fa-user:hover {
     width: 100%;
     float: left;
     min-height: 100dvh;
+}
+
+.her-sec {
+    background-image: url(../src/assets/bg-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px 0px;
+    width: 100%;
+    float: left;
+    min-height: 60dvh;
 }
 
 .sec1 {
@@ -120,4 +130,10 @@ i.fa-regular.fa-user:hover {
     background: #3a3a3a;
     border-radius: inherit;
     min-height: 60px;
+}
+
+@media (max-width: 576px) {
+    .main-para {
+    font-size: 14px;
+    }
 }

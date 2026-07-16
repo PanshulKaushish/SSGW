@@ -4,7 +4,7 @@ const slugify = require("slugify");
 const FILE = "products.json";
 const CATEGORIES_FILE = "categories.json";
 
-// GET /api/products?category=biology&search=beaker&featured=true
+// GET  
 exports.getProducts = (req, res) => {
   const { category, search, featured } = req.query;
   let products = readData(FILE);

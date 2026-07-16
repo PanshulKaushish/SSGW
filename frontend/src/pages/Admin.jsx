@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import '../style/Admin.css'
 
-// Change this if your backend runs on a different port
-const API_BASE = 'http://localhost:5000/api'
+import { API_BASE, UPLOADS_BASE } from '../config'
 
 function Admin() {
   const [token, setToken] = useState(localStorage.getItem('adminToken') || null)
@@ -154,14 +153,21 @@ async function authFetch(url, token, onAuthError, options = {}) {
   return res
 }
 
+const EMPTY_PRODUCT_FORM = {
+  name: '', categorySlug: '', description: '', unit: '', minOrderQty: 1, inStock: true, featured: false,
+}
+
+const PAGE_SIZE = 6
+
 function ProductsTab({ token, onAuthError }) {
   const [products, setProducts] = useState([])
   const [categories, setCategories] = useState([])
-  const [form, setForm] = useState({
-    name: '', categorySlug: '', description: '', unit: '', minOrderQty: 1,
-  })
+  const [form, setForm] = useState(EMPTY_PRODUCT_FORM)
   const [imageFiles, setImageFiles] = useState(null)
   const [status, setStatus] = useState('')
+  const [editingId, setEditingId] = useState(null) // null = "add" mode, otherwise the product id being edited
+  const [filterCategory, setFilterCategory] = useState('all')
+  const [page, setPage] = useState(1)
 
   const loadProducts = () => {
     fetch(`${API_BASE}/products`).then((r) => r.json()).then(setProducts).catch(() => setStatus('Could not reach backend - is it running?'))
@@ -175,9 +181,45 @@ function ProductsTab({ token, onAuthError }) {
     loadCategories()
   }, [])
 
+  // Quick lookup so cards can show a readable category name instead of just the slug
+  const categoryName = (slug) => categories.find((c) => c.slug === slug)?.name || slug || 'Uncategorized'
+
+  const filteredProducts = filterCategory === 'all'
+    ? products
+    : products.filter((p) => p.categorySlug === filterCategory)
+
+  const totalPages = Math.max(1, Math.ceil(filteredProducts.length / PAGE_SIZE))
+  const safePage = Math.min(page, totalPages)
+  const pagedProducts = filteredProducts.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE)
+
+  // Reset back to page 1 whenever the filter or underlying data changes
+  useEffect(() => { setPage(1) }, [filterCategory, products.length])
+
+  const resetForm = () => {
+    setForm(EMPTY_PRODUCT_FORM)
+    setImageFiles(null)
+    setEditingId(null)
+  }
+
+  const startEdit = (p) => {
+    setEditingId(p.id)
+    setForm({
+      name: p.name || '',
+      categorySlug: p.categorySlug || '',
+      description: p.description || '',
+      unit: p.unit || '',
+      minOrderQty: p.minOrderQty || 1,
+      inStock: p.inStock !== false,
+      featured: !!p.featured,
+    })
+    setImageFiles(null)
+    setStatus('')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   const handleSubmit = async (e) => {
     e.preventDefault()
-    setStatus('Saving...')
+    setStatus(editingId ? 'Updating...' : 'Saving...')
     const data = new FormData()
     Object.entries(form).forEach(([key, val]) => data.append(key, val))
     if (imageFiles) {
@@ -185,11 +227,12 @@ function ProductsTab({ token, onAuthError }) {
     }
 
     try {
-      const res = await authFetch(`${API_BASE}/products`, token, onAuthError, { method: 'POST', body: data })
+      const url = editingId ? `${API_BASE}/products/${editingId}` : `${API_BASE}/products`
+      const method = editingId ? 'PUT' : 'POST'
+      const res = await authFetch(url, token, onAuthError, { method, body: data })
       if (!res.ok) throw new Error('Failed to save product')
-      setStatus('Product added.')
-      setForm({ name: '', categorySlug: '', description: '', unit: '', minOrderQty: 1 })
-      setImageFiles(null)
+      setStatus(editingId ? 'Product updated.' : 'Product added.')
+      resetForm()
       loadProducts()
     } catch (err) {
       setStatus(err.message)
@@ -200,6 +243,7 @@ function ProductsTab({ token, onAuthError }) {
     if (!window.confirm('Delete this product?')) return
     try {
       await authFetch(`${API_BASE}/products/${id}`, token, onAuthError, { method: 'DELETE' })
+      if (editingId === id) resetForm()
       loadProducts()
     } catch (err) {
       setStatus(err.message)
@@ -210,7 +254,7 @@ function ProductsTab({ token, onAuthError }) {
     <div className="row g-4">
       <div className="col-xxl-4">
         <form className="admin-form-card" onSubmit={handleSubmit}>
-          <h5>Add Product</h5>
+          <h5>{editingId ? 'Edit Product' : 'Add Product'}</h5>
           <input
             className="form-control mb-2" placeholder="Product name" required
             value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -222,6 +266,9 @@ function ProductsTab({ token, onAuthError }) {
             <option value="">Select category</option>
             {categories.map((c) => <option key={c.id} value={c.slug}>{c.name}</option>)}
           </select>
+          {categories.length === 0 && (
+            <p className="admin-hint mb-2">No categories yet — add one in the Categories tab first.</p>
+          )}
           <textarea
             className="form-control mb-2" placeholder="Description" rows="3"
             value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })}
@@ -231,38 +278,107 @@ function ProductsTab({ token, onAuthError }) {
             value={form.unit} onChange={(e) => setForm({ ...form, unit: e.target.value })}
           />
           <input
-            type="file" className="form-control mb-3" multiple accept="image/*"
+            type="number" min="1" className="form-control mb-2" placeholder="Minimum order quantity"
+            value={form.minOrderQty} onChange={(e) => setForm({ ...form, minOrderQty: e.target.value })}
+          />
+          <div className="d-flex gap-3 mb-2 admin-checkbox-row">
+            <label className="admin-checkbox">
+              <input
+                type="checkbox" checked={form.inStock}
+                onChange={(e) => setForm({ ...form, inStock: e.target.checked })}
+              /> In stock
+            </label>
+            <label className="admin-checkbox">
+              <input
+                type="checkbox" checked={form.featured}
+                onChange={(e) => setForm({ ...form, featured: e.target.checked })}
+              /> Featured
+            </label>
+          </div>
+          <input
+            type="file" className="form-control mb-1" multiple accept="image/*"
             onChange={(e) => setImageFiles(e.target.files)}
           />
-          <button type="submit" className="botn w-100">Add Product</button>
+          {editingId && (
+            <p className="admin-hint mb-3">Leave images empty to keep the current ones.</p>
+          )}
+          <div className="d-flex gap-2 mt-2">
+            <button type="submit" className="botn w-100">
+              {editingId ? 'Update Product' : 'Add Product'}
+            </button>
+            {editingId && (
+              <button type="button" className="admin-cancel-btn" onClick={resetForm}>
+                Cancel
+              </button>
+            )}
+          </div>
           {status && <p className="admin-status">{status}</p>}
         </form>
       </div>
 
       <div className="col-xxl-8">
         <div className="admin-list-card">
-          <h5>Existing Products ({products.length})</h5>
-          {products.length === 0 && <p className="para">No products yet.</p>}
-          {products.map((p) => (
-            <div className="admin-list-row" key={p.id}>
-              <div>
-                <strong>{p.name}</strong>
-                <p className="para mb-0">{p.categorySlug} · {p.unit}</p>
+          <div className="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+            <h5 className="mb-0">Existing Products ({filteredProducts.length})</h5>
+            <select
+              className="form-select admin-status-select"
+              value={filterCategory}
+              onChange={(e) => setFilterCategory(e.target.value)}
+            >
+              <option value="all">All categories</option>
+              {categories.map((c) => <option key={c.id} value={c.slug}>{c.name}</option>)}
+            </select>
+          </div>
+          {filteredProducts.length === 0 && <p className="para">No products yet.</p>}
+          <div className="admin-media-grid">
+            {pagedProducts.map((p) => (
+              <div className="admin-media-item" key={p.id}>
+                <img
+                  src={p.images && p.images.length > 0 ? `${UPLOADS_BASE}${p.images[0]}` : 'https://via.placeholder.com/300x300?text=No+Image'}
+                  alt={p.name}
+                />
+                <div className="admin-media-info">
+                  <span className="admin-media-id">ID: {p.id}</span>
+                  <span className="admin-media-id">{categoryName(p.categorySlug)}</span>
+                  {!p.inStock && <span className="admin-media-id admin-badge-outstock">Out of stock</span>}
+                  <p className="para mb-1"><strong>{p.name}</strong></p>
+                  <p className="para mb-2">{p.unit}</p>
+                  <div className="d-flex gap-2">
+                    <button className="admin-edit-btn" onClick={() => startEdit(p)}>Edit</button>
+                    <button className="admin-delete-btn" onClick={() => handleDelete(p.id)}>Delete</button>
+                  </div>
+                </div>
               </div>
-              <button className="admin-delete-btn" onClick={() => handleDelete(p.id)}>Delete</button>
+            ))}
+          </div>
+
+          {totalPages > 1 && (
+            <div className="admin-page-tabs">
+              {Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
+                <button
+                  key={n}
+                  className={`admin-page-tab-btn ${n === safePage ? 'active' : ''}`}
+                  onClick={() => setPage(n)}
+                >
+                  {n}
+                </button>
+              ))}
             </div>
-          ))}
+          )}
         </div>
       </div>
     </div>
   )
 }
 
+const EMPTY_CATEGORY_FORM = { name: '', description: '' }
+
 function CategoriesTab({ token, onAuthError }) {
   const [categories, setCategories] = useState([])
-  const [form, setForm] = useState({ name: '', description: '' })
+  const [form, setForm] = useState(EMPTY_CATEGORY_FORM)
   const [imageFile, setImageFile] = useState(null)
   const [status, setStatus] = useState('')
+  const [editingId, setEditingId] = useState(null)
 
   const loadCategories = () => {
     fetch(`${API_BASE}/categories`).then((r) => r.json()).then(setCategories).catch(() => setStatus('Could not reach backend - is it running?'))
@@ -270,19 +386,34 @@ function CategoriesTab({ token, onAuthError }) {
 
   useEffect(() => { loadCategories() }, [])
 
+  const resetForm = () => {
+    setForm(EMPTY_CATEGORY_FORM)
+    setImageFile(null)
+    setEditingId(null)
+  }
+
+  const startEdit = (c) => {
+    setEditingId(c.id)
+    setForm({ name: c.name || '', description: c.description || '' })
+    setImageFile(null)
+    setStatus('')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   const handleSubmit = async (e) => {
     e.preventDefault()
-    setStatus('Saving...')
+    setStatus(editingId ? 'Updating...' : 'Saving...')
     const data = new FormData()
     Object.entries(form).forEach(([key, val]) => data.append(key, val))
     if (imageFile) data.append('image', imageFile)
 
     try {
-      const res = await authFetch(`${API_BASE}/categories`, token, onAuthError, { method: 'POST', body: data })
+      const url = editingId ? `${API_BASE}/categories/${editingId}` : `${API_BASE}/categories`
+      const method = editingId ? 'PUT' : 'POST'
+      const res = await authFetch(url, token, onAuthError, { method, body: data })
       if (!res.ok) throw new Error('Failed to save category')
-      setStatus('Category added.')
-      setForm({ name: '', description: '' })
-      setImageFile(null)
+      setStatus(editingId ? 'Category updated. Note: renaming changes its slug, so re-check product pages relying on it.' : 'Category added.')
+      resetForm()
       loadCategories()
     } catch (err) {
       setStatus(err.message)
@@ -290,9 +421,10 @@ function CategoriesTab({ token, onAuthError }) {
   }
 
   const handleDelete = async (id) => {
-    if (!window.confirm('Delete this category?')) return
+    if (!window.confirm('Delete this category? Products assigned to it will remain but show as Uncategorized.')) return
     try {
       await authFetch(`${API_BASE}/categories/${id}`, token, onAuthError, { method: 'DELETE' })
+      if (editingId === id) resetForm()
       loadCategories()
     } catch (err) {
       setStatus(err.message)
@@ -303,7 +435,7 @@ function CategoriesTab({ token, onAuthError }) {
     <div className="row g-4">
       <div className="col-xxl-4">
         <form className="admin-form-card" onSubmit={handleSubmit}>
-          <h5>Add Category</h5>
+          <h5>{editingId ? 'Edit Category' : 'Add Category'}</h5>
           <input
             className="form-control mb-2" placeholder="Category name" required
             value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -313,10 +445,22 @@ function CategoriesTab({ token, onAuthError }) {
             value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })}
           />
           <input
-            type="file" className="form-control mb-3" accept="image/*"
+            type="file" className="form-control mb-1" accept="image/*"
             onChange={(e) => setImageFile(e.target.files[0])}
           />
-          <button type="submit" className="botn w-100">Add Category</button>
+          {editingId && (
+            <p className="admin-hint mb-3">Leave image empty to keep the current one.</p>
+          )}
+          <div className="d-flex gap-2 mt-2">
+            <button type="submit" className="botn w-100">
+              {editingId ? 'Update Category' : 'Add Category'}
+            </button>
+            {editingId && (
+              <button type="button" className="admin-cancel-btn" onClick={resetForm}>
+                Cancel
+              </button>
+            )}
+          </div>
           {status && <p className="admin-status">{status}</p>}
         </form>
       </div>
@@ -325,15 +469,25 @@ function CategoriesTab({ token, onAuthError }) {
         <div className="admin-list-card">
           <h5>Existing Categories ({categories.length})</h5>
           {categories.length === 0 && <p className="para">No categories yet.</p>}
-          {categories.map((c) => (
-            <div className="admin-list-row" key={c.id}>
-              <div>
-                <strong>{c.name}</strong>
-                <p className="para mb-0">/{c.slug}</p>
+          <div className="admin-media-grid">
+            {categories.map((c) => (
+              <div className="admin-media-item" key={c.id}>
+                <img
+                  src={c.image ? `${UPLOADS_BASE}${c.image}` : 'https://via.placeholder.com/300x300?text=No+Image'}
+                  alt={c.name}
+                />
+                <div className="admin-media-info">
+                  <span className="admin-media-id">ID: {c.id}</span>
+                  <span className="admin-media-id">/{c.slug}</span>
+                  <p className="para mb-2"><strong>{c.name}</strong></p>
+                  <div className="d-flex gap-2">
+                    <button className="admin-edit-btn" onClick={() => startEdit(c)}>Edit</button>
+                    <button className="admin-delete-btn" onClick={() => handleDelete(c.id)}>Delete</button>
+                  </div>
+                </div>
               </div>
-              <button className="admin-delete-btn" onClick={() => handleDelete(c.id)}>Delete</button>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
     </div>
@@ -406,7 +560,7 @@ function MediaTab({ token, onAuthError }) {
           <div className="admin-media-grid">
             {media.map((m) => (
               <div className="admin-media-item" key={m.id}>
-                <img src={`http://localhost:5000${m.url}`} alt={m.label} />
+                <img src={`${UPLOADS_BASE}${m.url}`} alt={m.label} />
                 <div className="admin-media-info">
                   <span className="admin-media-id">ID: {m.id}</span>
                   <p className="para mb-1">{m.label}</p>

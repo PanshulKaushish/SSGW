@@ -1,5 +1,6 @@
 import React from 'react'
 import "../style/Home.css"
+import '../style/mobile.css'
 import Reveal from '../components/Reveal'
 import { Link } from 'react-router-dom'
 import Media from '../components/Media'
@@ -23,9 +24,46 @@ function Home() {
         </div>
       </section>
 
+      <section className="sec">
+        <div className="container">
+          <div className="row justify-content-between">
+            <div className="col-xxl-6">
+              <Reveal animation='slide-in-left' duration='duration-medium'>
+                <div className="img-wrapper">
+                  <Media id={43} alt="" />
+                  <Reveal animation='scale-in-center' duration='duration-medium'>
+                    <div className="box">
+                      <ul className="why">
+                        <li className="choose">ISO 9001 Certified Manufacturing Facility</li>
+                        <li className="choose">High-Grade Borosilicate Glass 3.3</li>
+                        <li className="choose">Strict Quality Inspection Process</li>
+                        <li className="choose">Bulk Production Capacity</li>
+                        <li className="choose">Competitive Export Pricing</li>
+                        <li className="choose">Secure Export Packaging</li>
+                        <li className="choose">OEM & Private Label Manufacturing</li>
+                      </ul>
+                    </div>
+                  </Reveal>
+                </div>
+              </Reveal>
+            </div>
+            <div className="col-xxl-5">
+              <Reveal animation='slide-in-right' duration='duration-medium'>
+                <h6 className="h-head">WHO WE ARE</h6>
+                <h2 className="home-head">Engineering Excellence in <span>Scientific Instrumentation</span></h2>
+                <p className="para">
+                  The scientific instrumentation industry has been playing a key role to sustain the growth of the world. Over time there is an ever-increasing need for us at Shamboo Scientific Glass Works to meet the more diversified and sophisticated demand from all walks of our industrial society. Shamboo Scientific Glass Works with enormous and diverse experience is the leading ISO 9001:2015 certified Manufacturer Company engaged in manufacturing and exporting high-quality <b>laboratory glassware, laboratory glass equipment, and borosilicate glass equipment</b> with a low coefficient of linear expansion borosilicate glass. These all products are perfectly matched components of top quality materials which guarantee economical and high-performance solutions tailored to customer requirements.
+                </p>
+                <Link to="/about"><button className='botn'>Discover more</button></Link>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="sec1">
         <div className="container">
-          <h2 className="home-head text-center">Why <span>Choose Us?</span></h2>
+          <h2 className="h-head text-center">Why Choose Us?</h2>
           <div className="element-box">
             <div className="row">
               <div className="col-lg-3 col-6">
@@ -79,43 +117,6 @@ function Home() {
           </div>
         </div>
       </section >
-
-      <section className="sec">
-        <div className="container">
-          <div className="row justify-content-between">
-            <div className="col-xxl-6">
-              <Reveal animation='slide-in-left' duration='duration-medium'>
-                <div className="img-wrapper">
-                  <Media id={43} alt="" />
-                  <Reveal animation='scale-in-center' duration='duration-medium'>
-                    <div className="box">
-                      <ul className="why">
-                        <li className="choose">ISO 9001 Certified Manufacturing Facility</li>
-                        <li className="choose">High-Grade Borosilicate Glass 3.3</li>
-                        <li className="choose">Strict Quality Inspection Process</li>
-                        <li className="choose">Bulk Production Capacity</li>
-                        <li className="choose">Competitive Export Pricing</li>
-                        <li className="choose">Secure Export Packaging</li>
-                        <li className="choose">OEM & Private Label Manufacturing</li>
-                      </ul>
-                    </div>
-                  </Reveal>
-                </div>
-              </Reveal>
-            </div>
-            <div className="col-xxl-5">
-              <Reveal animation='slide-in-right' duration='duration-medium'>
-                <h6 className="h-head">WHO WE ARE</h6>
-                <h2 className="home-head">Engineering Excellence in <span>Scientific Instrumentation</span></h2>
-                <p className="para">
-                  The scientific instrumentation industry has been playing a key role to sustain the growth of the world. Over time there is an ever-increasing need for us at Shamboo Scientific Glass Works to meet the more diversified and sophisticated demand from all walks of our industrial society. Shamboo Scientific Glass Works with enormous and diverse experience is the leading ISO 9001:2015 certified Manufacturer Company engaged in manufacturing and exporting high-quality <b>laboratory glassware, laboratory glass equipment, and borosilicate glass equipment</b> with a low coefficient of linear expansion borosilicate glass. These all products are perfectly matched components of top quality materials which guarantee economical and high-performance solutions tailored to customer requirements.
-                </p>
-                <Link to="/about"><button className='botn'>Discover more</button></Link>
-              </Reveal>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <section className="sec">
         <div className="container">
