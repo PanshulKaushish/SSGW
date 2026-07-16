@@ -4,11 +4,12 @@ import '../style/mobile.css'
 import Reveal from '../components/Reveal'
 import { Link } from 'react-router-dom'
 import Media from '../components/Media'
+import bg from '../assets/bg-1.jpg'
 
 function Home() {
   return (
     <div>
-      <section className="hero">
+      <section className="hero" style={{backgroundImage: `linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url(${bg})`}}>
         <div className="container">
           <Reveal animation='slide-in-bottom' duration="duration-medium">
             <h1 className="main-head">Advanced Scientific Equipment <br /><span>Built for Accuracy and Innovation</span> <br />Contact us Today!</h1>
